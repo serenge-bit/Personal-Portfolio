@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Abigail  — Portfolio</title>
+
+ 
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<body>
+
+  <!-- The NAV bar, lot of div -->
+  <nav class="navbar navbar-expand-lg navbar-light shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">PORTFOLIO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO  -->
+  <header id="home" class="hero-full">
+    <div class="hero-bg" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h2 class="hero-intro fade-up">Creating clean, welcoming web experiences</h2>
+          <p class="text-muted mb-0 fade-up" style="max-width:640px;">
+            Simple interfaces that feel modern and calm — built with attention to detail and a love for clean code.
+          </p>
+        </div>
+
+        <div class="col-lg-5 d-flex justify-content-center justify-content-lg-end">
+          <div class="name-card fade-up" role="region" aria-label="Intro name card">
+            <div class="small text-muted">Hello, I’m</div>
+            <h1 class="name-text">ABIGAIL</h1>
+            <p class="mb-0 text-muted">Front-end developer • HTML &amp; CSS • Learning JavaScript</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT section that I centered, it looks cool -->
+  <section id="about" class="py-5 text-center fade-up">
+    <div class="container">
+      <h2 class="fw-bold mb-4">About Me</h2>
+      <p class="lead text-muted mx-auto" style="max-width: 780px;">
+        Hi, I’m <strong>Abigail Serenge</strong> — a passionate and creative front-end developer who loves turning ideas into interactive experiences.
+        I enjoy designing clean, modern interfaces that feel both beautiful and intuitive. What excites me most about coding is the ability
+        to blend logic with creativity to bring digital experiences to life — whether it’s a personal project, a prototype, or a polished website.
+      </p>
+      <p class="text-muted mx-auto" style="max-width: 780px;">
+        Beyond the screen, I’m a curious learner and storyteller who believes technology should connect, inspire, and empower people.
+        I’m currently growing my skills in web development while exploring how design and interactivity can create a lasting impression online.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-5 fade-up">
+    <div class="container">
+      <h2 class="fw-bold mb-4 text-center">My Skills</h2>
+      <div class="row gy-3">
+        <div class="col-md-4">
+          <!--Use of cards-->
+          <div class="skill-card">
+            <h5 class="mb-2">HTML</h5>
+            <p class="small">
+              I build semantic, accessible HTML with clear structure — using proper headings, forms, lists, and landmarks so content is understandable for users
+              and assistive technologies. I focus on clean markup that’s easy to maintain and scales well as projects grow.
+            </p>
+          </div>
+        </div>
+  <!--2nd div-->
+        <div class="col-md-4">
+          <div class="skill-card">
+            <h5 class="mb-2">CSS</h5>
+            <p class="small">
+              I craft responsive layouts using Flexbox and Grid, optimize spacing and typography, and apply subtle visual polish — rounded corners, soft shadows,
+              and gentle transitions — to deliver interfaces that feel modern and calm. I prioritize reusable CSS patterns for consistency.
+            </p>
+          </div>
+        </div>
+        <!--3rd div-->
+        <div class="col-md-4">
+          <div class="skill-card">
+            <h5 class="mb-2">Bootstrap · Git · JavaScript (Intro)</h5>
+            <p class="small">
+              I use Bootstrap to speed up responsive layouts and components, Git/GitHub for version control and collaboration, and I’m expanding my JavaScript skills
+              to add interactive behavior and small client-side enhancements.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS (rounded images, with hover effect) -->
+  <section id="projects" class="py-5 fade-up">
+    <div class="container">
+      <h2 class="fw-bold mb-4 text-center">Projects</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card project-card border-0 shadow-sm rounded-4 overflow-hidden">
+            <img src="Image/bridge.jpeg" alt="Project 1 screenshot" class="card-img-top project-img">
+            <div class="card-body">
+              <h5 class="card-title">School Assignment Site</h5>
+              <p class="card-text text-muted small mb-2">A responsive page built with HTML &amp; CSS.</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#mymodal" >Learn More</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card project-card border-0 shadow-sm rounded-4 overflow-hidden">
+            <img src="Image/bank.jpeg" alt="Bank Management Sytem" class="card-img-top project-img">
+            <div class="card-body">
+              <h5 class="card-title">Simple Bank Management Sytem</h5>
+              <p class="card-text text-muted small mb-2">Small Managementbanking sytem to impove efficiency.</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#mymodal2" >Learn More</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card project-card border-0 shadow-sm rounded-4 overflow-hidden">
+            <img src="Image/simple html.jpeg" alt="Simple HTML page" class="card-img-top project-img">
+            <div class="card-body">
+              <h5 class="card-title">Simple HTML page</h5>
+              <p class="card-text text-muted small mb-2">A simple html page that one can share there progress.</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#mymodal3" >Learn More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-5 bg-light fade-up">
+    <div class="container">
+      <h2 class="fw-bold mb-4 text-center">Contact</h2>
+
+      <div class="row justify-content-center">
+        <!-- Now the form column -->
+        <div class="col-lg-4">
+          <div class="card rounded-4 p-3 shadow-sm">
+            <form action="mailto:abigailserenge5@gmail.com" method="GET" enctype="text/plain" class="needs-validation" novalidate>
+              <div class="mb-2">
+                <label class="form-label">Name</label>
+                <input class="form-control" type="text" name="name" required>
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+
+              <div class="mb-2">
+                <label class="form-label">Email</label>
+                <input class="form-control" type="email" name="email" required>
+                <div class="invalid-feedback">Please enter a valid email.</div>
+              </div>
+
+              <div class="mb-2">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" name="message" rows="4" required></textarea>
+                <div class="invalid-feedback">Please write a message.</div>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center">
+                <small class="text-muted">Or email: <a href="mailto:your.email@example.com">abigailserenge5@gmail.com</a></small>
+                <button class="btn btn-primary">Send</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Where to find me-->
+        <div class="col-lg-3">
+          <div class="contact-mini rounded-4 p-3 shadow-sm h-100">
+            <div class="mb-2 fw-bold">Find me</div>
+            <div class="small text-muted mb-2">GitHub: <a href="https://github.com/serenge-bit" target="_blank" rel="noopener">serenge-bit</a></div>
+            <div class="small text-muted mb-2">LinkedIn: <a href="https://www.linkedin.com/in/abigail-serenge-17b06123a/" target="_blank" rel="noopener">Abigail Serenge</a></div>
+            <div class="small text-muted">WhatsApp: <a href="https://wa.me/254748875117" target="_blank" rel="noopener">+254 7XX XXX XXX</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--Added a modal for 1st project-->
+  <div class="modal" tabindex="-1" id="mymodal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Software Development</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Learn to create websites using html css and bootstrap.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!--2nd modal for 2nd project-->
+<div class="modal" tabindex="-1" id="mymodal2">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Software Development</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Learn to create websites using html css and bootstrap.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!--3rd modal -->
+<div class="modal" tabindex="-1" id="mymodal3">
+  <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Software Development</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>Learn to create websites using html css and bootstrap.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+</div>
+
+  <!-- FOOTER -->
+  <footer class="py-4">
+    <div class="container text-center small text-muted">
+      &copy; <span id="year"></span> Abigail Serenge &amp; CSS
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Small JS: year, IntersectionObserver for fade-up, and form validation -->
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // IntersectionObserver: animate .fade-up when in view
+    (function () {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    })();
+
+    // Bootstrap-style validation
+    (function () {
+      'use strict';
+      const forms = document.querySelectorAll('.needs-validation');
+      Array.from(forms).forEach(function (form) {
+        form.addEventListener('submit', function (event) {
+          if (!form.checkValidity()) {
+            event.preventDefault();
+            event.stopPropagation();
+          }
+          form.classList.add('was-validated');
+        }, false);
+      });
+    })();
+  </script>
+</body>
+</html>
